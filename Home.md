@@ -1,5 +1,5 @@
 ## Cobbler中文指南
-* [Cobbler快速入门](https://github.com/magnosaurus/Cobbler/wiki/Cobbler%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+[Cobbler快速入门](https://github.com/magnosaurus/Cobbler/wiki/Cobbler%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 * [第1章 Cobbler简介        ](https://github.com/magnosaurus/Cobbler/wiki/Cobbler%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 * [第2章 Cobbler安装配置    ](https://github.com/magnosaurus/Cobbler/wiki/%E7%AC%AC1%E7%AB%A0-Cobbler%E7%AE%80%E4%BB%8B)
 * [第3章 Cobbler基本功能    ](https://github.com/magnosaurus/Cobbler/wiki/%E7%AC%AC3%E7%AB%A0-Cobbler%E5%9F%BA%E6%9C%AC%E5%BA%94%E7%94%A8)
